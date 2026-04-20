@@ -1,0 +1,11 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+experiments/models/
+experiments/videos/
+logs/
+.wandb/
+*.zip
+.DS_Store

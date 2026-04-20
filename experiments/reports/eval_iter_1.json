@@ -1,0 +1,13 @@
+{
+  "mean_reward": 73.60662677988682,
+  "std_reward": 8.148511644384664,
+  "performance_grade": "D",
+  "pct_of_target": 36.8,
+  "failure_modes": [
+    "NO_CRITICAL_FAILURES: Agent is learning normally."
+  ],
+  "recommendations": [
+    "Increase n_epochs from current value to improve sample efficiency"
+  ],
+  "text_analysis": "Performance Grade: D\nMean Reward: 73.61 \u00b1 8.15\n\nFailure Modes Detected:\n  - NO_CRITICAL_FAILURES: Agent is learning normally.\n\nRecommendations:\n  - Increase n_epochs from current value to improve sample efficiency\n\nConfig snapshot: lr=0.0003, steps=2048, timesteps=50000"
+}

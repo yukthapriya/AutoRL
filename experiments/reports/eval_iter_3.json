@@ -1,0 +1,14 @@
+{
+  "mean_reward": 143.26610873204888,
+  "std_reward": 17.97664116753465,
+  "performance_grade": "C",
+  "pct_of_target": 71.6,
+  "failure_modes": [
+    "NO_CRITICAL_FAILURES: Agent is learning normally."
+  ],
+  "recommendations": [
+    "Performance is good \u2014 try fine-tuning learning_rate slightly",
+    "Consider increasing timesteps for final polish"
+  ],
+  "text_analysis": "Performance Grade: C\nMean Reward: 143.27 \u00b1 17.98\n\nFailure Modes Detected:\n  - NO_CRITICAL_FAILURES: Agent is learning normally.\n\nRecommendations:\n  - Performance is good \u2014 try fine-tuning learning_rate slightly\n  - Consider increasing timesteps for final polish\n\nConfig snapshot: lr=0.0003, steps=2048, timesteps=150000"
+}
