@@ -1,4 +1,4 @@
-# 🤖 RoboAgent — Autonomous RL Experiment Framework
+# RoboAgent — Autonomous RL Experiment Framework
 
 An autonomous agentic AI system that runs robotics experiments, evaluates results, identifies failure modes using VLMs, and iteratively improves performance — all without human intervention.
 
@@ -6,7 +6,7 @@ An autonomous agentic AI system that runs robotics experiments, evaluates result
 
 ---
 
-## 🎯 What It Does
+## What It Does
 
 ```
 Task → Plan → Run Experiment → Evaluate → VLM Analysis → Improve → Repeat
@@ -21,7 +21,7 @@ The agent autonomously:
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 roboagent/
@@ -44,7 +44,7 @@ roboagent/
 
 ---
 
-## ⚡ Quick Start
+## Quick Start
 
 ### 1. Clone & Open in VS Code
 ```bash
@@ -97,7 +97,7 @@ streamlit run dashboard/app.py
 
 ---
 
-## 🧠 Key Technologies
+## Key Technologies
 
 | Layer | Technology | Purpose |
 |---|---|---|
@@ -132,11 +132,11 @@ analyze_failure_visually(video_path, metrics, task)
 
 ---
 
-## 📊 Example Output
+##  Example Output
 
 ```
 ========================================
-🤖 RoboAgent Starting Autonomous Experiment Loop
+ RoboAgent Starting Autonomous Experiment Loop
 ========================================
 Task: Train a CartPole balancing agent
 Max Iterations: 5
@@ -159,18 +159,14 @@ Experiment done. Mean reward: 389.1
 
 ...
 
-✅ RoboAgent Finished
+ RoboAgent Finished
 Best Reward Achieved: 447.3
 Total Iterations: 5
 ```
 
 ---
 
-## 🎥 Demo
+##  Demo
 
 [Insert GIF/video here showing the autonomous loop in action]
 
----
-
-## 📄 License
-MIT
